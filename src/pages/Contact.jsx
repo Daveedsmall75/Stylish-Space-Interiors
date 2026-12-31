@@ -1,6 +1,4 @@
-
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
 import emailjs from '@emailjs/browser';
 
 import {
@@ -10,6 +8,12 @@ import {
   MapPin,
   MessageCircle,
 } from 'lucide-react';
+
+import {
+  SiInstagram,
+  SiTiktok,
+  SiYoutube,
+} from 'react-icons/si';
 
 import Navbar from '../components/Navbar.jsx';
 import Footer from '../components/Footer.jsx';
@@ -149,7 +153,7 @@ function Contact() {
 
                 <div>
                   <h3>Our Location</h3>
-                  <p>Business location to be added</p>
+                  <p>Lagos Nigeria</p>
                 </div>
               </div>
 
@@ -166,17 +170,42 @@ function Contact() {
               <ArrowUpRight size={17} />
             </a>
 
+            {/* SOCIAL MEDIA */}
             <div className="contact-social">
               <h3>Connect With Us</h3>
 
-              <div className="contact-social-links">
-                <a href="#instagram">
-                  Instagram <ArrowUpRight size={15} />
+              <div className="contact-socials">
+
+                <a
+                  href="https://www.instagram.com/stylishspace.interiors/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Instagram"
+                  title="Instagram"
+                >
+                  <SiInstagram />
                 </a>
 
-                <a href="#facebook">
-                  Facebook <ArrowUpRight size={15} />
+                <a
+                  href="https://www.tiktok.com/@stylishspaceinteriors"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="TikTok"
+                  title="TikTok"
+                >
+                  <SiTiktok />
                 </a>
+
+                <a
+                  href="https://www.youtube.com/@stylishspaceinteriors"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="YouTube"
+                  title="YouTube"
+                >
+                  <SiYoutube />
+                </a>
+
               </div>
             </div>
           </div>
@@ -299,9 +328,6 @@ function Contact() {
           </div>
 
         </section>
-
-      
-
       </main>
 
       <Footer />

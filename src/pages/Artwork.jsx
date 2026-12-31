@@ -6,50 +6,87 @@ import { ArrowUpRight, X } from 'lucide-react';
 import Navbar from '../components/Navbar.jsx';
 import Footer from '../components/Footer.jsx';
 
+
 const artworks = [
   {
     id: 1,
     title: 'Abstract Harmony',
     category: 'Abstract Art',
-    image:
-      'https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=900',
+    image: 'artwork1.PNG',
+    description: 'A little celebration of style, character and the joy of being together. Inspired by playful encounters, bold personalities and the beauty of life’s unexpected moments. A scene where art, fashion and imagination meet.',
   },
   {
     id: 2,
-    title: 'Earth & Form',
+    title: 'Azora',
     category: 'Contemporary Art',
-    image:
-      'https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=900',
+    image: 'azora.PNG',
+    description: 'A little world of colour, fun and endless possibilities. Where being unusual is part of the charm, nothing is ever too much, and there’s always room for a little more. Take a little trip into AZORA.',
   },
   {
     id: 3,
-    title: 'Colour Expression',
-    category: 'Modern Art',
-    image:
-      'https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?w=900',
+    title: 'Eccentric',
+    category: 'Abstract Art',
+    image: 'eccentric.PNG',
+    description: 'Why should everything be ordinary? Eccentric celebrates the unusual, the unexpected and the beauty of being different. Because not everything has to make sense to be beautiful, and not everything has to appeal to everyone.',
   },
   {
     id: 4,
-    title: 'The Art of Detail',
-    category: 'Decorative Art',
-    image:
-      'https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?w=900',
+    title: 'Goldmine',
+    category: 'Mixed Media Art',
+    image: 'goldmine.PNG',
+    description: 'Inspired by the journey of life, GOLDMINE explores the contrast between the roughness of our experiences and the beauty that can emerge from them. Dark, rugged textures meet flowing gold and touches of ocean blue, symbolising hope, dreams and the things that keep us going. Every detail comes together to tell a story of finding beauty in unexpected places.',
   },
   {
     id: 5,
-    title: 'Creative Perspectives',
-    category: 'Contemporary Art',
-    image:
-      'https://images.unsplash.com/photo-1571115764595-644a1f56a55c?w=900',
+    title: 'Driftline',
+    category: 'Real Sea Sand and Sea Shell',
+    image: 'driftline.PNG',
+    description: 'A little piece of the ocean brought to life on canvas, inspired by the movement of wave, the beauty of the sea and the details nature leave behind.',
   },
   {
     id: 6,
-    title: 'Beyond Imagination',
-    category: 'Abstract Art',
-    image:
-      'https://images.unsplash.com/photo-1549490349-8643362247b5?w=900',
+    title: 'Terra Rouge',
+    category: 'Mixed Media Art',
+    image: 'terra-rouge.PNG',
+    description: 'TERRA ROUGE is a little piece of the earth brought to life through art. Made with real red sand and layers of rich texture, this piece celebrates the raw beauty of nature. Bold, warm and full of character, it’s designed to bring depth and make a statement in any space.',
+  },
+  {
+    id: 7,
+    title: 'Noyau',
+    category: 'Mixed Media Art',
+    image: 'Noya.PNG',
+    description: 'NOYAU is where nature meets sculpture. Inspired by the raw beauty of natural elements, each piece is shaped through rich textures, organic materials and handcrafted details. A celebration of nature’s imperfections, transformed into timeless sculptural art.',
+  },
+  {
+    id: 8,
+    title: 'Atelier',
+    category: 'Mixed Media Art',
+    image: 'ateliar.PNG',
+    description: 'Atelier is a celebration of form, texture and craftmanship with its bold three-dimensional finish, each piece bring depth and character to a space. Avaliable in burgundy, yellow, blue and custom color to suit your style.',
+  },
+  {
+    id: 9,
+    title: 'A Happy Place',
+    category: 'Textured Art',
+    image: 'a-happy-place.PNG',
+    description: 'An uplifting textured artwork created to bring warmth, joy and personality into your surroundings. A lovely statement piece for spaces that feel welcoming and inspiring.',
+  },
+  {
+    id: 10,
+    title: 'Mosaic',
+    category: 'Sculptural Art',
+    image: 'mosaic.PNG',
+    description: 'Different pieces, different pattern, different personalities, coming together as a whole. MOSAIC celebrate individaulity and the beauty of how seemingly different things can create somethig extraordinary',
+  },
+  {
+    id: 11,
+    title: 'The Beautiful Mess',
+    category: 'Textured Art',
+    image: 'the-beautiful-mess.PNG',
+    description: 'THE BEAUTIFUL MESS celebrates the beauty of imperfection, spontaneity and creative freedom. A playful coming together of colours, textures and forms, reminding us that not everything has to be perfectly arranged to be beautiful. Sometimes, the magic is in the mess.',
   },
 ];
+
 
 function Artwork() {
   const [selectedArtwork, setSelectedArtwork] = useState(null);
@@ -160,10 +197,7 @@ function Artwork() {
 
                 <h2>{selectedArtwork.title}</h2>
 
-                <p>
-                  Interested in this artwork? Contact us
-                  to learn more.
-                </p>
+                <p>{selectedArtwork.description}</p>
 
                 <Link to="/contact" className="btn-primary">
                   Make an Enquiry <ArrowUpRight size={18} />

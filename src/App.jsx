@@ -38,13 +38,13 @@ useEffect(() => {
       number: '02',
       title: 'Artwork',
       description: 'Beautiful art pieces that bring character and expression into your space.',
-      image: 'https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=900',
+      image: '/luxury-artwork.png',
     },
     {
       number: '03',
       title: 'Furniture & Decor',
       description: 'Carefully selected furniture and accessories to complete your interior.',
-      image: 'https://images.unsplash.com/photo-1538688423619-a81d3f23454b?w=900',
+      image: '/furniture-decor.png',
     },
   ];
 
@@ -73,14 +73,14 @@ useEffect(() => {
 
   const artworks = [
     {
-      title: 'Floral Expressions',
-      category: 'Classic Artwork',
-      image: 'https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=900',
+      title: 'Abstract Harmony',
+      category: 'Abstract Art',
+      image: '/abstract-harmony-homepage.PNG',
     },
     {
       title: 'Modern Abstract',
       category: 'Contemporary Art',
-      image: 'https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=900',
+      image: 'noyau.PNG',
     },
     {
       title: 'Artistic Details',
@@ -103,7 +103,7 @@ useEffect(() => {
     {
       title: 'Elegant Details',
       category: 'Furniture & Decor',
-      image: 'https://images.unsplash.com/photo-1538688423619-a81d3f23454b?w=900',
+      image: '/furniture-decor.png',
     },
   ];
 
@@ -133,15 +133,13 @@ useEffect(() => {
             </span>
 
             <h1>
-              Elevating Spaces.
+              Every space has potential.
               <br />
-              <span>Enriching Lives.</span>
+              <span>We know how to bring it to life.</span>
             </h1>
 
             <p>
-              We create beautiful, functional and timeless interiors
-              that reflect your personality, inspire everyday living
-              and make every space feel special.
+              We work with you to understand what your space needs, develop the right design and bring the different element together, from interiors, furnitures, to the finishing details.
             </p>
 
             <div className="hero-buttons">
