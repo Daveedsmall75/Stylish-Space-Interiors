@@ -46,7 +46,7 @@ useEffect(() => {
     number: '03',
     title: 'Furniture & Decor',
     description: 'Carefully selected furniture and accessories to complete your interior.',
-    image: '/furniture-decor.png',
+    image: '/furniture-homepage.jpg',
     link: '/furniture',
   },
 ];
