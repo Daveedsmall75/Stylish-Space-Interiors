@@ -28,25 +28,28 @@ useEffect(() => {
 }, []);
 
   const services = [
-    {
-      number: '01',
-      title: 'Interior Design',
-      description: 'Thoughtfully designed interiors that reflect your personality and lifestyle.',
-      image: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=900',
-    },
-    {
-      number: '02',
-      title: 'Artwork',
-      description: 'Beautiful art pieces that bring character and expression into your space.',
-      image: '/luxury-artwork.png',
-    },
-    {
-      number: '03',
-      title: 'Furniture & Decor',
-      description: 'Carefully selected furniture and accessories to complete your interior.',
-      image: '/furniture-decor.png',
-    },
-  ];
+  {
+    number: '01',
+    title: 'Interior Design',
+    description: 'Thoughtfully designed interiors that reflect your personality and lifestyle.',
+    image: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=900',
+    link: '/projects',
+  },
+  {
+    number: '02',
+    title: 'Artwork',
+    description: 'Beautiful art pieces that bring character and expression into your space.',
+    image: '/abstract-harmony-homepage.PNG',
+    link: '/artwork',
+  },
+  {
+    number: '03',
+    title: 'Furniture & Decor',
+    description: 'Carefully selected furniture and accessories to complete your interior.',
+    image: '/furniture-decor.png',
+    link: '/furniture',
+  },
+];
 
   const projects = [
     {
@@ -96,14 +99,14 @@ useEffect(() => {
 
   const furnitureItems = [
     {
-      title: 'Contemporary Living',
-      category: 'Modern Furniture',
-      image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900',
+      title: 'Stylish Furniture',
+      category: 'Modern Living',
+      image: '/furniture-homepage.jpg',
     },
     {
-      title: 'Elegant Details',
+      title: 'Stylish Decor',
       category: 'Furniture & Decor',
-      image: '/furniture-decor.png',
+      image: '/decor-homepage.jpg',
     },
   ];
 
@@ -188,42 +191,55 @@ useEffect(() => {
         </section>
 
         {/* SERVICES */}
-        <section className="services-section" id="services">
-          <div className="section-heading">
-            <div>
-              <span className="section-label">WHAT WE DO</span>
-              <h2>Our Services</h2>
-            </div>
+<section className="services-section" id="services">
 
-            <p>
-              From the first idea to the finishing touches,
-              we bring your vision to life.
-            </p>
-          </div>
+  <div className="section-heading">
+    <div>
+      <span className="section-label">WHAT WE DO</span>
+      <h2>Our Services</h2>
+    </div>
 
-          <div className="services-grid">
-            {services.map((service) => (
-              <article className="service-card" key={service.number}>
-                <div className="service-image">
-                  <img src={service.image} alt={service.title} />
-                </div>
+    <p>
+      From the first idea to the finishing touches,
+      we bring your vision to life.
+    </p>
+  </div>
 
-                <div className="service-info">
-                  <span>{service.number}</span>
-                  <h3>{service.title}</h3>
-                  <p>{service.description}</p>
+  <div className="services-grid">
 
-                  <Link
-                    to="/contact"
-                    aria-label={`Enquire about ${service.title}`}
-                  >
-                    <ArrowUpRight size={20} />
-                  </Link>
-                </div>
-              </article>
-            ))}
-          </div>
-        </section>
+    {services.map((service) => (
+      <article className="service-card" key={service.number}>
+
+        <Link
+          to={service.link}
+          className="service-image"
+          aria-label={`Explore ${service.title}`}
+        >
+          <img src={service.image} alt={service.title} />
+        </Link>
+
+        <div className="service-info">
+
+          <span>{service.number}</span>
+
+          <h3>{service.title}</h3>
+
+          <p>{service.description}</p>
+
+          <Link
+            to={service.link}
+            aria-label={`Explore ${service.title}`}
+          >
+            <ArrowUpRight size={20} />
+          </Link>
+
+        </div>
+
+      </article>
+    ))}
+
+  </div>
+</section>
 
         {/* PROJECTS */}
         <section className="projects-section" id="projects">

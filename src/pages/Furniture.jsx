@@ -9,45 +9,45 @@ import Footer from '../components/Footer.jsx';
 const furnitureItems = [
   {
     id: 1,
-    title: 'Modern Accent Chair',
-    category: 'Living Room Furniture',
+    title: 'Sculptural Sofa',
+    category: '',
     image:
-      'https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=900',
+      '/pinkchair.jpg',
   },
   {
     id: 2,
-    title: 'Elegant Living Space',
-    category: 'Interior Decor',
+    title: 'Contemporary Design',
+    category: '',
     image:
-      'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=900',
+      '/furniture02.jpg',
   },
   {
     id: 3,
-    title: 'Contemporary Sofa',
-    category: 'Living Room Furniture',
+    title: 'Modern Accent Chair',
+    category: '',
     image:
-      'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=900',
+      '/greenchair02.jpg',
   },
   {
     id: 4,
-    title: 'Minimalist Dining Space',
-    category: 'Dining Furniture',
+    title: 'Ruffle Vase Set',
+    category: '',
     image:
-      'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=900',
+      '/burgundy-decor.jpg',
   },
   {
     id: 5,
-    title: 'Statement Interior',
-    category: 'Home Decor',
+    title: 'Olive Glass Vase',
+    category: '',
     image:
-      'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900',
+      '/green-decor.jpg',
   },
   {
     id: 6,
-    title: 'Elegant Home Details',
-    category: 'Decorative Pieces',
+    title: 'Statement Glassware',
+    category: '',
     image:
-      'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=900',
+      '/plenty-decor.jpg',
   },
 ];
 

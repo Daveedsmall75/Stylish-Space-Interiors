@@ -288,6 +288,25 @@ img {
   transition: transform 0.5s;
 }
 
+.service-image {
+  display: block;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.service-image img {
+  transition: transform 0.5s ease;
+}
+
+.service-card:hover .service-image img {
+  transform: scale(1.05);
+}
+
+.service-info a {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
 .service-card:hover img {
   transform: scale(1.05);
 }
