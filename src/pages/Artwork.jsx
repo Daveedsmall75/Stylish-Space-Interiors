@@ -97,17 +97,6 @@ function Artwork() {
 
       <main className="artwork-page">
 
-        {/* PAGE INTRODUCTION */}
-        <section className="collection-page artwork-page-header">
-          <span className="section-label">ART WITH PERSONALITY</span>
-
-          <h1>Our Artwork Collection</h1>
-
-          <p>
-            Discover beautiful artwork selected to bring
-            colour, character and creativity into every space.
-          </p>
-        </section>
 
         {/* ARTWORK GALLERY */}
         <section className="artwork-collection">

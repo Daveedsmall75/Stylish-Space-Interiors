@@ -88,7 +88,7 @@ function Footer() {
         <div className="footer-column">
           <h3>Our Services</h3>
 
-          <Link to="/#services">Interior Design</Link>
+          <Link to="/projects">Interior Design</Link>
           <Link to="/artwork">Artwork</Link>
           <Link to="/furniture">Furniture & Decor</Link>
         </div>

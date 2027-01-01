@@ -60,19 +60,6 @@ function Furniture() {
 
       <main className="furniture-page">
 
-        {/* PAGE INTRODUCTION */}
-        <section className="collection-page furniture-page-header">
-          <span className="section-label">THE FINISHING TOUCH</span>
-
-          <h1>Furniture & Decor</h1>
-
-          <p>
-            Explore our collection of carefully selected
-            furniture and decorative pieces, thoughtfully
-            chosen to bring comfort, elegance and personality
-            into every space.
-          </p>
-        </section>
 
         {/* FURNITURE GALLERY */}
         <section className="furniture-collection">

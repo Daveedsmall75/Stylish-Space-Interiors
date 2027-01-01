@@ -118,21 +118,24 @@ function Projects() {
       {/* NAVIGATION */}
       <Navbar />
 
-      {/* PROJECT INTRODUCTION */}
-      <section className="projects-intro">
-        <span className="section-label">OUR PORTFOLIO</span>
 
-        <h1>Spaces We've Created</h1>
-
-        <p>
-          Explore a collection of spaces thoughtfully designed
-          to inspire comfort, beauty and everyday living.
-        </p>
-      </section>
 
       {/* PROJECT CARDS */}
-      <section className="all-projects">
-        <div className="all-projects-grid">
+<section className="all-projects">
+
+  <div className="artwork-gallery-heading projects-gallery-heading">
+    <div>
+      <span className="section-label">OUR PORTFOLIO</span>
+      <h2>Spaces We've Created</h2>
+    </div>
+
+    <p>
+      Explore a collection of spaces thoughtfully designed
+      to inspire comfort, beauty and everyday living.
+    </p>
+  </div>
+
+  <div className="all-projects-grid">
         {projects.map((project, index) => (
   <article className="portfolio-card" key={project.id}>
 

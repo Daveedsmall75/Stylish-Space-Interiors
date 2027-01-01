@@ -46,69 +46,12 @@ useEffect(() => {
     number: '03',
     title: 'Furniture & Decor',
     description: 'Carefully selected furniture and accessories to complete your interior.',
-    image: '/furniture-homepage.jpg',
+    image: '/ourservice-furniture-homepage.jpg',
     link: '/furniture',
   },
 ];
 
-  const projects = [
-    {
-      title: 'Modern Living Room',
-      category: 'Residential Interior',
-      image: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1000',
-    },
-    {
-      title: 'Contemporary Elegance',
-      category: 'Luxury Interior',
-      image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1000',
-    },
-    {
-      title: 'Minimalist Living',
-      category: 'Interior Styling',
-      image: 'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=1000',
-    },
-    {
-      title: 'Modern Comfort',
-      category: 'Furniture & Decor',
-      image: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=1000',
-    },
-  ];
 
-  const artworks = [
-    {
-      title: 'Abstract Harmony',
-      category: 'Abstract Art',
-      image: '/abstract-harmony-homepage.PNG',
-    },
-    {
-      title: 'Modern Abstract',
-      category: 'Contemporary Art',
-      image: 'noyau.PNG',
-    },
-    {
-      title: 'Artistic Details',
-      category: 'Decorative Artwork',
-      image: 'https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?w=900',
-    },
-    {
-      title: 'Creative Expression',
-      category: 'Modern Collection',
-      image: 'https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?w=900',
-    },
-  ];
-
-  const furnitureItems = [
-    {
-      title: 'Stylish Furniture',
-      category: 'Modern Living',
-      image: '/furniture-homepage.jpg',
-    },
-    {
-      title: 'Stylish Decor',
-      category: 'Furniture & Decor',
-      image: '/decor-homepage.jpg',
-    },
-  ];
 
   return (
     <>
@@ -146,10 +89,10 @@ useEffect(() => {
             </p>
 
             <div className="hero-buttons">
-              <a href="#projects" className="primary-button">
-                Explore Our Projects
-                <ArrowRight size={18} />
-              </a>
+              <a href="#services" className="primary-button">
+  Explore Our Services
+  <ArrowRight size={18} />
+</a>
 
               <Link to="/contact" className="hero-secondary-button">
                 Book a Consultation
@@ -206,163 +149,38 @@ useEffect(() => {
   </div>
 
   <div className="services-grid">
+  {services.map((service) => (
+    <Link
+      to={service.link}
+      className="service-card"
+      key={service.number}
+    >
+      <div className="service-image">
+        <img src={service.image} alt={service.title} />
 
-    {services.map((service) => (
-      <article className="service-card" key={service.number}>
+        <span className="service-image-cta">
+          Explore Service
+          <ArrowUpRight size={16} />
+        </span>
+      </div>
 
-        <Link
-          to={service.link}
-          className="service-image"
-          aria-label={`Explore ${service.title}`}
-        >
-          <img src={service.image} alt={service.title} />
-        </Link>
+      <div className="service-info">
+        <span>{service.number}</span>
 
-        <div className="service-info">
+        <h3>{service.title}</h3>
 
-          <span>{service.number}</span>
+        <p>{service.description}</p>
 
-          <h3>{service.title}</h3>
-
-          <p>{service.description}</p>
-
-          <Link
-            to={service.link}
-            aria-label={`Explore ${service.title}`}
-          >
-            <ArrowUpRight size={20} />
-          </Link>
-
-        </div>
-
-      </article>
-    ))}
-
-  </div>
+        <span className="service-arrow-button">
+          <ArrowUpRight size={20} />
+        </span>
+      </div>
+    </Link>
+  ))}
+</div>
 </section>
 
-        {/* PROJECTS */}
-        <section className="projects-section" id="projects">
-          <div className="section-heading">
-            <div>
-              <span className="section-label">OUR PORTFOLIO</span>
-              <h2>Spaces We've Created</h2>
-            </div>
-
-            <p>
-              A collection of spaces thoughtfully designed
-              to inspire comfort, beauty and everyday living.
-            </p>
-          </div>
-
-          <div className="portfolio-grid">
-            {projects.map((project, index) => (
-              <article className="portfolio-card" key={project.title}>
-                <div className="portfolio-image">
-                  <img src={project.image} alt={project.title} />
-
-                  <div className="portfolio-overlay">
-                    <span>0{index + 1}</span>
-                    <h3>{project.title}</h3>
-                    <p>{project.category}</p>
-
-                    <Link to="/projects" className="portfolio-view-link">
-                      View Project <ArrowUpRight size={18} />
-                    </Link>
-                  </div>
-                </div>
-              </article>
-            ))}
-          </div>
-
-          <div className="portfolio-bottom">
-            <p>Every space tells a story. Let's create yours.</p>
-
-            <Link to="/projects" className="text-link">
-              Explore All Projects <ArrowRight size={17} />
-            </Link>
-          </div>
-        </section>
-
-        {/* ARTWORK COLLECTION PREVIEW */}
-        <section className="home-collection-section" id="artwork">
-          <div className="section-heading">
-            <div>
-              <span className="section-label">ART WITH PERSONALITY</span>
-              <h2>Art That Tells a Story</h2>
-            </div>
-
-            <p>
-              Discover beautiful artwork selected to bring
-              colour, character and creativity into your space.
-            </p>
-          </div>
-
-          <div className="home-collection-grid">
-            {artworks.slice(0, 2).map((artwork) => (
-              <article className="home-collection-card" key={artwork.title}>
-                <Link to="/artwork" className="home-collection-image">
-                  <img src={artwork.image} alt={artwork.title} />
-
-                  <span className="home-collection-view">
-                    View Artwork <ArrowUpRight size={18} />
-                  </span>
-                </Link>
-
-                <div className="home-collection-info">
-                  <h3>{artwork.title}</h3>
-                  <p>{artwork.category}</p>
-                </div>
-              </article>
-            ))}
-          </div>
-
-          <div className="home-collection-bottom">
-            <Link to="/artwork" className="text-link">
-              Explore All Artwork <ArrowRight size={17} />
-            </Link>
-          </div>
-        </section>
-
-        {/* FURNITURE & DECOR PREVIEW */}
-        <section className="home-collection-section" id="furniture-and-decor">
-          <div className="section-heading">
-            <div>
-              <span className="section-label">THE FINISHING TOUCH</span>
-              <h2>Furniture & Decor</h2>
-            </div>
-
-            <p>
-              Carefully selected furniture and decorative pieces
-              that bring comfort, sophistication and character.
-            </p>
-          </div>
-
-          <div className="home-collection-grid">
-            {furnitureItems.map((item) => (
-              <article className="home-collection-card" key={item.title}>
-                <Link to="/furniture" className="home-collection-image">
-                  <img src={item.image} alt={item.title} />
-
-                  <span className="home-collection-view">
-                    View Item <ArrowUpRight size={18} />
-                  </span>
-                </Link>
-
-                <div className="home-collection-info">
-                  <h3>{item.title}</h3>
-                  <p>{item.category}</p>
-                </div>
-              </article>
-            ))}
-          </div>
-
-          <div className="home-collection-bottom">
-            <Link to="/furniture" className="text-link">
-              Explore All Furniture <ArrowRight size={17} />
-            </Link>
-          </div>
-        </section>
+        
 
         {/* CONTACT */}
         
